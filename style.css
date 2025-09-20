@@ -1,0 +1,48 @@
+h1 img {
+    display: block;
+    margin: 0 auto; /* центрирование по горизонтали */
+    width: 150px; /* размер изображения */
+    height: 150px;
+    object-fit: cover; /* чтобы не растягивалось */
+    border-radius: 50%; /* делает изображение круглым */
+    /* border: 4px solid #3498db; синяя рамка */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* лёгкая тень */
+}
+
+h2 {
+    text-align: center;            /* Центрирование текста */
+    color: #00aaff;                /* Голубой цвет */
+    font-family: 'Arial', sans-serif; /* Шрифт */
+    font-size: 28px;               /* Размер шрифта */
+    margin-bottom: 30px;           /* Отступ снизу */
+}
+.block {
+    border: 2px solid #00aaff ;     /* Чёрная рамка */
+    border-radius: 0;              /* Прямоугольная форма */
+    background-color: #ffffff;     /* Белый фон */
+    color: #00aaff;                /* Чёрный текст */
+    font-family: 'Roboto', sans-serif;
+    font-size: 18px;
+
+    padding: 15px 20px;
+    margin: 10px auto;             /* Центрирование блока */
+    width: 250px;
+
+    text-align: center;            /* Центрирование текста */
+    cursor: pointer;
+
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.block:hover {
+    background-color: #00aaff;   /* Голубой фон при наведении */
+    color: white;              /* Чёрный текст при наведении */
+    transform: scale(1.03);
+}
+a {
+    text-decoration: none;
+    display: block; /* чтобы занимала всю ширину блока */
+}
+
+
+
